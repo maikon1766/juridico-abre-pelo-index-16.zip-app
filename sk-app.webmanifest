@@ -1,6 +1,6 @@
 {
-  "name": "Virar App (PWA instalável)",
-  "short_name": "Virar App",
+  "name": "SK Um por Um",
+  "short_name": "SK Um por Um",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
