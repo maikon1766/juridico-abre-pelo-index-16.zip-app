@@ -1,6 +1,6 @@
 {
-  "name": "Juridico-abre-pelo-index (16).zip",
-  "short_name": "Juridico-abr",
+  "name": "Virar App (PWA instalável)",
+  "short_name": "Virar App",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
